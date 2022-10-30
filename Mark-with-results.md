@@ -1,4 +1,5 @@
-djusted learning rate to 0.00040
+```
+Adjusted learning rate to 0.00040
 Train ...
 Epoch: [499][ 0/97]	Loss 4.1483e-01 (4.1483e-01)
 Epoch: [499][25/97]	Loss 4.1905e-01 (4.0530e-01)
@@ -17,4 +18,4 @@ Fill memory bank for mining the nearest neighbors (val) ...
 Fill Memory Bank [0/20]
 Mine the nearest neighbors (Top-5)
 Accuracy of top-5 nearest neighbors on val set is 77.79
-
+```
